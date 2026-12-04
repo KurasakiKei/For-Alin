@@ -28,7 +28,7 @@ background-attachment: fixed;
   border: 1px solid #303235;
   border-top: 5px solid #c8102e;
   border-radius: 6px;
-  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+  box-shadow: 0 24px 70px rgba(28, 29, 31, 0.8);
 }
 
 .container::before {
